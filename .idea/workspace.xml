@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a1dfaf55-bf8a-4ee9-8471-2db1dcf5e4cc" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/com/practice/Algorithms/CyclicSort.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -23,6 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SKKhatai&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SKKhatai/Problem-Solving.git&quot;,
+    &quot;accountId&quot;: &quot;b96d0635-bd99-4146-9add-ae1e2e7448a4&quot;
+  }
+}</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="mock:///Dummy.txt" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -30,67 +41,90 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="2khAWxXaWS0tBQJUKSrAE2FGY0Q" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+  <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AverageArray.executor": "Run",
-    "Application.BinarySearch.executor": "Run",
-    "Application.BinaryTree_Creation.executor": "Run",
-    "Application.BracketBalancing.executor": "Run",
-    "Application.BubbleSort.executor": "Run",
-    "Application.CharacterCount.executor": "Run",
-    "Application.Check2.executor": "Run",
-    "Application.Class2.executor": "Run",
-    "Application.CommonElements_Arr.executor": "Run",
-    "Application.Count3.executor": "Run",
-    "Application.CyclicSort.executor": "Run",
-    "Application.HashMap_Practice.executor": "Run",
-    "Application.HeapDSA.executor": "Run",
-    "Application.Highest_Frequency_Character.executor": "Run",
-    "Application.InsertionSort.executor": "Run",
-    "Application.K_largest_Element.executor": "Run",
-    "Application.LongestPalindromeSubstring.executor": "Run",
-    "Application.LongestPalindromicSubstring.executor": "Run",
-    "Application.LongestUniqueSubString.executor": "Run",
-    "Application.LongestWord.executor": "Run",
-    "Application.Longest_Unique_SubStr.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.MergeSort.executor": "Run",
-    "Application.MissingCharacterInAnArray.executor": "Run",
-    "Application.MissingNumberInArray.executor": "Run",
-    "Application.ModifiedArray.executor": "Run",
-    "Application.Problem.executor": "Run",
-    "Application.RemoveSpecialCharFroaAString.executor": "Run",
-    "Application.ReversingAnArrayList.executor": "Run",
-    "Application.RomanProblem.executor": "Run",
-    "Application.Rotate90D2DArray.executor": "Run",
-    "Application.SelectionSort.executor": "Run",
-    "Application.StackImplementation.executor": "Run",
-    "Application.StringChangeLetter.executor": "Run",
-    "Application.StringRotation.executor": "Run",
-    "Application.SumOfTwoNumbers.executor": "Run",
-    "Application.SwapEvenPosition.executor": "Run",
-    "Application.TOHRecursion.executor": "Run",
-    "Application.com.practice.Algorithms.MergeSort.executor": "Run",
-    "Application.privatemethod.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Udemy SpringBoot",
-    "onboarding.tips.debug.path": "D:/ThinkCorePractice/src/Main.java",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AverageArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BinarySearch.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BinaryTree_Creation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BracketBalancing.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BubbleSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CharacterCount.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Check2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Class2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CommonElements_Arr.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Count3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CyclicSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HashMap_Practice.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HeapDSA.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Highest_Frequency_Character.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InsertionSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.K_largest_Element.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LongestPalindromeSubstring.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LongestPalindromicSubstring.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LongestUniqueSubString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LongestWord.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Longest_Unique_SubStr.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MergeSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MissingCharacterInAnArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MissingNumberInArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ModifiedArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Problem.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RemoveSpecialCharFroaAString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReversingAnArrayList.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RomanProblem.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Rotate90D2DArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SelectionSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StackImplementation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringChangeLetter.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringRotation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfTwoNumbers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwapEvenPosition.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TOHRecursion.executor&quot;: &quot;Run&quot;,
+    &quot;Application.com.practice.Algorithms.MergeSort.executor&quot;: &quot;Run&quot;,
+    &quot;Application.privatemethod.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/DELL/Documents/GitHub/Problem-Solving&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;D:/ThinkCorePractice/src/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Application.CyclicSort">
-    <configuration name="CharacterCount" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.practice.problem.CharacterCount" />
+}</component>
+  <component name="RunManager" selected="Application.SwapEvenPosition">
+    <configuration name="AverageArray" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.practice.problem.AverageArray" />
+      <module name="ImportantInterviewProblem" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.practice.problem.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Count3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.practice.problem.Count3" />
       <module name="ImportantInterviewProblem" />
       <extension name="coverage">
         <pattern>
@@ -128,21 +162,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StringChangeLetter" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.practice.problem.StringChangeLetter" />
-      <module name="ImportantInterviewProblem" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.practice.problem.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="SumOfTwoNumbers" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.practice.problem.SumOfTwoNumbers" />
+    <configuration name="SwapEvenPosition" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.practice.problem.SwapEvenPosition" />
       <module name="ImportantInterviewProblem" />
       <extension name="coverage">
         <pattern>
@@ -156,13 +177,20 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.SwapEvenPosition" />
+        <item itemvalue="Application.Count3" />
+        <item itemvalue="Application.AverageArray" />
         <item itemvalue="Application.CyclicSort" />
         <item itemvalue="Application.LongestWord" />
-        <item itemvalue="Application.StringChangeLetter" />
-        <item itemvalue="Application.SumOfTwoNumbers" />
-        <item itemvalue="Application.CharacterCount" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -172,8 +200,14 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1723725473384</updated>
+      <workItem from="1774165405897" duration="2563000" />
+      <workItem from="1775662250102" duration="6791000" />
+      <workItem from="1776615960452" duration="17000" />
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="RECENT_FILTERS">
@@ -270,11 +304,6 @@
           <url>file://$PROJECT_DIR$/src/com/practice/problem/BinarySearch.java</url>
           <line>12</line>
           <option name="timeStamp" value="15" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/com/practice/problem/AverageArray.java</url>
-          <line>8</line>
-          <option name="timeStamp" value="16" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/com/practice/DSA/CommonElements_Arr.java</url>
@@ -384,7 +413,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/com/practice/problem/Rotate90D2DArray.java</url>
           <line>3</line>
-          <properties class="com.practice.problem.Rotate90D2DArray" method="main">
+          <properties class="com.practice.problem.Rotate90D2DArray">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -393,7 +422,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/com/practice/problem/ModifiedArray.java</url>
           <line>5</line>
-          <properties class="com.practice.problem.ModifiedArray" method="main">
+          <properties class="com.practice.problem.ModifiedArray">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -402,7 +431,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/com/practice/implementation/BinaryTree_Creation.java</url>
           <line>81</line>
-          <properties class="com.practice.implementation.BinaryTree_Creation" method="main">
+          <properties class="com.practice.implementation.BinaryTree_Creation">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
@@ -420,7 +449,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/com/practice/DSA/Longest_Unique_SubStr.java</url>
           <line>12</line>
-          <properties class="com.practice.DSA.Longest_Unique_SubStr" method="getLongestSubstr">
+          <properties class="com.practice.DSA.Longest_Unique_SubStr">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>
